@@ -1,6 +1,6 @@
 # Bài 8 · Behavioral Patterns
 Python 3.12, chỉ dùng thư viện chuẩn. Giải nén rồi mở PowerShell tại thư mục chứa README.md. Chạy python -m unittest -v. Mở SVG bằng trình duyệt. DOT là mã nguồn sơ đồ. tests.txt lưu kết quả kiểm thử. Tất cả ví dụ framework là tài liệu đọc, không cần cài framework.
- 
+
 Cách tự học: đọc đề ở mục 3, mở test trước, thử viết lời giải ở bản sao. Sau đó so sánh với phần sau dòng # Advanced. Trong test, m là bí danh của module bài học.
 
 ## 06 · Strategy — Chọn cách tính phí
