@@ -1,0 +1,14 @@
+digraph G {
+graph [bgcolor="#f6fafc",pad=0.35,ranksep=0.8,nodesep=0.45]
+node [fontname="DejaVu Sans",shape=record,style=filled,color="#17686b",fillcolor="#ccf5ef"]
+edge [color="#17686b",fontname="DejaVu Sans",fontsize=10]
+L [label="{Logistics|+ dispatch(order)\l+ create_vehicle()\l}",fillcolor="#ffebca"]
+V [label="{«Protocol» Vehicle|+ deliver()}",fillcolor="#ffebca"]
+L -> V [style=dashed,label="   sử dụng   "]
+RoadLogistics -> L [arrowhead=empty]
+SeaLogistics -> L [arrowhead=empty]
+Truck -> V [style=dashed,arrowhead=empty]
+Ship -> V [style=dashed,arrowhead=empty]
+RoadLogistics -> Truck [style=dashed,label="tạo"]
+SeaLogistics -> Ship [style=dashed,label="tạo"]
+}

@@ -1,0 +1,9 @@
+digraph G {
+graph [bgcolor="#f6fafc",pad=0.35,ranksep=0.6]
+node [fontname="DejaVu Sans",shape=box,style="rounded,filled",color="#17686b",fillcolor="#ccf5ef"]
+edge [color="#17686b",fontname="DejaVu Sans"]
+"Quầy A" -> Display [label=" Display()"]
+"Quầy B" -> Display [label=" Display()"]
+Display [shape=record,label="{Display|− _instance|+ __new__(cls)\l+ message\l}",fillcolor="#ffebca"]
+Display -> "Cùng một bảng hiện số A07"
+}

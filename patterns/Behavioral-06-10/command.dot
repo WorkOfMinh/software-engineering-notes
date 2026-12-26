@@ -1,0 +1,6 @@
+digraph G {
+graph [bgcolor="#f7fbff",pad=0.4,ranksep=0.55]
+node [fontname="DejaVu Sans",shape=box,style="rounded,filled",color="#205567",fillcolor="#d4f5ed"]
+edge [fontname="DejaVu Sans",color="#205567",fontsize=11]
+Client -> SwitchOn [label="create"]; Client -> press [label="submit"]; press -> SwitchOn [label="execute"]; SwitchOn -> Lamp [label="on = True"]
+}

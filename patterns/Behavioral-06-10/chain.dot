@@ -1,0 +1,6 @@
+digraph G {
+graph [bgcolor="#f7fbff",pad=0.4,ranksep=0.55]
+node [fontname="DejaVu Sans",shape=box,style="rounded,filled",color="#205567",fillcolor="#d4f5ed"]
+edge [fontname="DejaVu Sans",color="#205567",fontsize=11]
+Clerk -> Manager [label="pass"]; Manager -> Manual [label="pass"]; Clerk -> Approved [label="1..50"]; Manager -> Approved [label="51..500"]
+}

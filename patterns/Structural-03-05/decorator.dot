@@ -1,0 +1,12 @@
+digraph G {
+graph [pad=0.3,ranksep=0.7]
+node [shape=box,style="rounded,filled",color="#15575c",fillcolor="#d5f6ee",fontname="DejaVu Sans"]
+edge [color="#15575c",fontname="DejaVu Sans",fontsize=11]
+Plain -> Renderer [arrowhead=empty,style=dashed]
+Wrapper -> Renderer [arrowhead=empty,style=dashed]
+Wrapper -> Renderer [label=" inner"]
+Brackets -> Wrapper [arrowhead=empty]
+MaskDigits -> Wrapper [arrowhead=empty]
+Numbered -> Wrapper [arrowhead=empty]
+Renderer [label="«Protocol» Renderer\nrender(text)",fillcolor="#ffe0b3"]
+}

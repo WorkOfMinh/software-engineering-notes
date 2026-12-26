@@ -1,0 +1,9 @@
+digraph G {
+graph [pad=0.3,ranksep=0.7]
+node [shape=box,style="rounded,filled",color="#15575c",fillcolor="#d5f6ee",fontname="DejaVu Sans"]
+edge [color="#15575c",fontname="DejaVu Sans",fontsize=11]
+Client -> Thermometer
+SensorAdapter -> Thermometer [arrowhead=empty,style=dashed]
+SensorAdapter -> LegacySensor [label=" fahrenheit()"]
+Thermometer [label="«Protocol» Thermometer\ncelsius()",fillcolor="#ffe0b3"]
+}

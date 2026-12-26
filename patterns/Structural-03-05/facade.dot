@@ -1,0 +1,10 @@
+digraph G {
+graph [pad=0.3,ranksep=0.7]
+node [shape=box,style="rounded,filled",color="#15575c",fillcolor="#d5f6ee",fontname="DejaVu Sans"]
+edge [color="#15575c",fontname="DejaVu Sans",fontsize=11]
+Client -> HelpDesk [label=" submit(title)"]
+HelpDesk [fillcolor="#ffe0b3"]
+HelpDesk -> Classifier [label=" 1. route"]
+HelpDesk -> Store [label=" 2. save"]
+HelpDesk -> Notifier [label=" 3. send"]
+}

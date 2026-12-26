@@ -1,0 +1,30 @@
+test_fallback (test_chain.Advanced.test_fallback) ... ok
+test_priority (test_chain.Advanced.test_priority) ... ok
+test_stop (test_chain.Advanced.test_stop) ... ok
+test_forward (test_chain.Basic.test_forward) ... ok
+test_limit (test_chain.Basic.test_limit) ... ok
+test_empty (test_command.Advanced.test_empty) ... ok
+test_invalid (test_command.Advanced.test_invalid) ... ok
+test_lifo (test_command.Advanced.test_lifo) ... ok
+test_deferred (test_command.Basic.test_deferred) ... ok
+test_execute (test_command.Basic.test_execute) ... ok
+test_deduplicate (test_observer.Advanced.test_deduplicate) ... ok
+test_failure (test_observer.Advanced.test_failure) ... ok
+test_snapshot (test_observer.Advanced.test_snapshot) ... ok
+test_broadcast (test_observer.Basic.test_broadcast) ... ok
+test_unsubscribe (test_observer.Basic.test_unsubscribe) ... ok
+test_close (test_state.Advanced.test_close) ... ok
+test_reject (test_state.Advanced.test_reject) ... ok
+test_reopen (test_state.Advanced.test_reopen) ... ok
+test_on (test_state.Basic.test_on) ... ok
+test_toggle (test_state.Basic.test_toggle) ... ok
+test_invalid (test_strategy.Advanced.test_invalid) ... ok
+test_keyword (test_strategy.Advanced.test_keyword) ... ok
+test_new_policy (test_strategy.Advanced.test_new_policy) ... ok
+test_standard (test_strategy.Basic.test_standard) ... ok
+test_swap (test_strategy.Basic.test_swap) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.001s
+
+OK

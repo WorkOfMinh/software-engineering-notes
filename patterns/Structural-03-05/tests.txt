@@ -1,0 +1,20 @@
+test_blank_id (test_adapter.Advanced.test_blank_id) ... ok
+test_missing_subject (test_adapter.Advanced.test_missing_subject) ... ok
+test_sources_agree (test_adapter.Advanced.test_sources_agree) ... ok
+test_body_temperature (test_adapter.Basic.test_body_temperature) ... ok
+test_freezing (test_adapter.Basic.test_freezing) ... ok
+test_hide_number (test_decorator.Advanced.test_hide_number) ... ok
+test_original_unchanged (test_decorator.Advanced.test_original_unchanged) ... ok
+test_preserve_number (test_decorator.Advanced.test_preserve_number) ... ok
+test_stack (test_decorator.Basic.test_stack) ... ok
+test_wrap (test_decorator.Basic.test_wrap) ... ok
+test_empty (test_facade.Advanced.test_empty) ... ok
+test_save_failure (test_facade.Advanced.test_save_failure) ... ok
+test_success (test_facade.Advanced.test_success) ... ok
+test_timeout (test_facade.Advanced.test_timeout) ... ok
+test_order (test_facade.Basic.test_order) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK

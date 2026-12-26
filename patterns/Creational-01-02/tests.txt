@@ -1,0 +1,15 @@
+test_csv (test_factory_method.Advanced.test_csv) ... ok
+test_extension (test_factory_method.Advanced.test_extension) ... ok
+test_json (test_factory_method.Advanced.test_json) ... ok
+test_validation (test_factory_method.Advanced.test_validation) ... ok
+test_road (test_factory_method.Basic.test_road) ... ok
+test_sea (test_factory_method.Basic.test_sea) ... ok
+test_concurrent (test_singleton.Advanced.test_concurrent) ... ok
+test_no_reset (test_singleton.Advanced.test_no_reset) ... ok
+test_identity (test_singleton.Basic.test_identity) ... ok
+test_shared_message (test_singleton.Basic.test_shared_message) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.021s
+
+OK
