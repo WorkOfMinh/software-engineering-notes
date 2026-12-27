@@ -1,0 +1,43 @@
+name: Python Unit Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test ${{ matrix.group }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    strategy:
+      fail-fast: false
+      matrix:
+        group:
+          - Creational-01-02
+          - Structural-03-05
+          - Behavioral-06-10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Check Python version
+        run: python --version
+
+      - name: Run unit tests
+        run: |
+          python -m unittest discover \
+            -s patterns/${{ matrix.group }} \
+            -v
