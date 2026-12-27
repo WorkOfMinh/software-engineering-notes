@@ -21,7 +21,7 @@ This roadmap tracks work available for review and planned exercises. The order b
 - [ ] **SOLID** — Add one example per principle and explain which change each design makes easier.
 - [ ] **Requirements engineering** — Draw the undo use case and clarify whether history survives a restart.
 - [ ] **Information architecture** — Create a sitemap and a user flow for assigning a ticket.
-- [ ] **Continuous integration** — Run all three test groups on GitHub Actions and check the first workflow result.
+- [x] **Continuous integration** — Run all three test groups on GitHub Actions and check the first workflow result.
 
 ## Later topics
 
