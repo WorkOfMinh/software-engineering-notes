@@ -1,23 +1,30 @@
 # Software Engineering Notes
 
-Ghi chú và bài thực hành trong quá trình học. Các tình huống ticket là ví dụ giả định.
+This repository collects Vietnamese study notes and Python exercises on software design and testing. It covers **10 design patterns** with **50 unit tests**. The help desk scenarios are fictional.
 
-## Hướng dẫn review
+[Foundation notes](notes.md) · [Learning roadmap](ROADMAP.md)
 
-- [Phân tích yêu cầu, Clean Code và SOLID](notes.md)
-- [01–02 · Singleton, Factory Method](patterns/Creational-01-02/)
-- [03–05 · Adapter, Decorator, Facade](patterns/Structural-03-05/)
-- [06–10 · Strategy, State, Observer, Command, Chain of Responsibility](patterns/Behavioral-06-10/)
+## Start with one example
 
-Mỗi nhóm có README mô tả ba đầu ra cho từng mẫu thiết kế.
+A coordinator assigns a ticket first to A, then to B, then to C. Who owns it after two undo operations?
 
-1. Tình huống, sơ đồ SVG, mã Python và kiểm thử Basic.
-2. Ví dụ từ framework để đối chiếu. Các đoạn này chưa được chạy trên SDK tương ứng.
-3. Bài tập mở rộng, lời giải và kiểm thử Advanced.
+1. Read the [user story and acceptance criteria](notes.md).
+2. Follow the assignment history in [command.py](patterns/Behavioral-06-10/command.py).
+3. Check how [test_lifo](patterns/Behavioral-06-10/test_command.py) verifies that the first undo restores B and the second restores A.
 
-## Kiểm thử
+## Design patterns
 
-Từ thư mục gốc, dùng Python 3.12 và thư viện chuẩn. Chạy từng nhóm riêng để unittest tìm đủ 50 test.
+Each group README links the examples to diagrams, framework references and advanced exercises. The framework snippets are illustrative. The test suite covers the Python examples only.
+
+| Group | Patterns | Tests |
+| --- | --- | ---: |
+| [Creational](patterns/Creational-01-02/README.md) | Singleton, Factory Method | 10 |
+| [Structural](patterns/Structural-03-05/README.md) | Adapter, Decorator, Facade | 15 |
+| [Behavioral](patterns/Behavioral-06-10/README.md) | Strategy, State, Observer, Command, Chain of Responsibility | 25 |
+
+## Run the tests
+
+Use Python 3.12 from the repository root. All exercises use the standard library.
 
 ```powershell
 python -m unittest discover -s patterns/Creational-01-02 -v
@@ -25,10 +32,11 @@ python -m unittest discover -s patterns/Structural-03-05 -v
 python -m unittest discover -s patterns/Behavioral-06-10 -v
 ```
 
-Để xem một bài, mở [Command](patterns/Behavioral-06-10/command.py) và [test_command.py](patterns/Behavioral-06-10/test_command.py). Thử dự đoán kết quả sau hai lần Undo trước khi đọc test_lifo.
+Each command should end with `OK`. All 50 tests passed locally on Windows with Python 3.12.10.
 
-## Phạm vi
+## References
 
-Tài liệu và ví dụ được biên soạn với sự hỗ trợ của AI. Kết quả test phản ánh hành vi của mã ví dụ. Phần tự thực hành có thể bổ sung bằng các commit riêng.
+- [Design pattern catalog](https://refactoring.guru/design-patterns/catalog)
+- [Python unittest documentation](https://docs.python.org/3.12/library/unittest.html)
 
-Chủ đề tiếp theo dự kiến là Information Architecture và User Flow.
+AI tools assisted with drafting the notes and examples.
