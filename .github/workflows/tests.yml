@@ -33,6 +33,9 @@ jobs:
           - name: Clean Code
             directory: docs/02-clean-code
 
+          - name: SOLID Principles
+            directory: docs/03-solid-principles
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
