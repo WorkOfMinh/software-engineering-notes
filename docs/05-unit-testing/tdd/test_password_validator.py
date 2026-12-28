@@ -38,3 +38,10 @@ class TestPassword(unittest.TestCase):
         result = is_valid(password)
 
         self.assertIs(result, False)
+
+    def test_missing_lowercase(self):
+        password = "ABCDEFG1"
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
