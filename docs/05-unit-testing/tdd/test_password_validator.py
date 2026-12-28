@@ -45,3 +45,10 @@ class TestPassword(unittest.TestCase):
         result = is_valid(password)
 
         self.assertIs(result, False)
+
+    def test_missing_digit(self):
+        password = "Abcdefgh"
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
