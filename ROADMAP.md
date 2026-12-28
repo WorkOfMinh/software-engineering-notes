@@ -1,33 +1,108 @@
 # Learning Roadmap
 
-[Back to the repository overview](README.md)
+[Repository overview](README.md) · [Learning milestones](MILESTONES.md)
 
-This roadmap tracks work available for review and planned exercises. The order below is a suggested study sequence.
+This roadmap follows the software engineering topics
+covered in the mentorship program.
 
-## Available for review
+## Phase 1 — Software Engineering Foundations
 
-| Topic | Evidence |
-| --- | --- |
-| Top-down analysis | [Breakdown of a help desk workflow](notes.md) |
-| Requirements engineering | [User story, use case, acceptance criteria and INVEST](notes.md) |
-| Clean Code and SOLID | [Naming, responsibility boundaries and five review questions](notes.md) |
-| Design patterns | [10 examples with diagrams, Python code and exercises](README.md#design-patterns) |
-| Unit testing | [50 passing local tests and commands to reproduce them](README.md#run-the-tests) |
+- [x] Top-down Approach
+- [x] Functional decomposition
+- [x] XMind visualization
+- [x] Clean Code fundamentals
+- [x] Refactoring
+- [x] SOLID principles
+- [x] 10 Design Patterns
+- [ ] Automated code quality checks
 
-## Next exercises
+## Phase 2 — Software Testing
 
-- [ ] **Top-down analysis** — Turn the existing outline into an XMind map and export an image for GitHub.
-- [x] **Clean Code** — Show one function before and after refactoring. Run the same tests against both versions.
-- [ ] **SOLID** — Add one example per principle and explain which change each design makes easier.
-- [ ] **Requirements engineering** — Draw the undo use case and clarify whether history survives a restart.
-- [ ] **Information architecture** — Create a sitemap and a user flow for assigning a ticket.
-- [x] **Continuous integration** — Run all three test groups on GitHub Actions and check the first workflow result.
+- [x] Unit Testing fundamentals
+- [x] Testing levels and types
+- [x] Testing Pyramid
+- [x] Arrange, Act, Assert
+- [x] Test Fixtures
+- [x] Equivalence Partitioning
+- [x] Boundary Value Analysis
+- [x] Test Doubles
+- [x] Code Coverage
+- [x] GitHub Actions test automation
+- [ ] Verify the CI coverage quality gate
+- [ ] Test-Driven Development
+- [ ] Testing best practices and anti-patterns
 
-## Later topics
+## Phase 3 — Requirements Engineering
 
-| Topic | Planned exercise |
-| --- | --- |
-| Database design | Draw an ER diagram, normalize a schema and compare it with a fact and dimension model. |
-| API design | Describe a ticket endpoint in OpenAPI with success and error examples. |
-| Software architecture | Compare layered and modular monolithic designs for the same example. |
-| Architecture documentation | Draw C4 context and container diagrams, then model a sequence and ticket state transitions. |
+- [x] User Story fundamentals
+- [x] INVEST principles
+- [x] Acceptance Criteria fundamentals
+- [ ] Functional requirements
+- [ ] Non-functional requirements
+- [ ] Requirements specification
+- [ ] Use Case Diagram
+- [ ] Use Case Specification
+- [ ] Requirements validation
+
+## Phase 4 — Information Architecture & UX
+
+- [ ] Information Architecture
+- [ ] Sitemap
+- [ ] User Flow
+- [ ] Wireframes
+- [ ] UI and UX fundamentals
+- [ ] Interface requirements
+
+## Phase 5 — Database Design
+
+- [ ] Relational database fundamentals
+- [ ] Entity Relationship Diagram
+- [ ] Primary and foreign keys
+- [ ] Normalization
+- [ ] Denormalization
+- [ ] Fact and dimension tables
+
+## Phase 6 — API Design & Documentation
+
+- [ ] HTTP fundamentals
+- [ ] REST API design
+- [ ] Request and response models
+- [ ] HTTP status codes
+- [ ] Error handling
+- [ ] OpenAPI specification
+- [ ] API documentation
+
+## Phase 7 — Software Architecture
+
+- [ ] Architecture fundamentals
+- [ ] N-tier architecture
+- [ ] Clean Architecture
+- [ ] Modular Monolith
+- [ ] Code structure and dependency management
+
+## Phase 8 — Architecture Documentation
+
+- [ ] C4 System Context Diagram
+- [ ] C4 Container Diagram
+- [ ] C4 Component Diagram
+- [ ] C4 Code Diagram
+- [ ] Sequence Diagram
+- [ ] ER Diagram
+- [ ] Component Diagram
+- [ ] State Diagram
+
+## Phase 9 — Cloud & DevOps
+
+- [ ] Cloud fundamentals
+- [ ] Containerization
+- [ ] Continuous Integration
+- [ ] Continuous Delivery
+- [ ] Deployment fundamentals
+- [ ] Monitoring and logging
+
+## Professional Skills
+
+- [ ] Autonomy at work
+- [ ] Technical communication
+- [ ] Documentation and reporting
+- [ ] Independent problem solving
