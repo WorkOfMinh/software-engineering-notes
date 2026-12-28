@@ -1,0 +1,19 @@
+import unittest
+
+from password_validator import is_valid
+
+
+class TestPassword(unittest.TestCase):
+
+    def test_eight_characters(self):
+        password = "Abcdef12" ## Arrange
+
+        result = is_valid(password)  ## Act
+
+        self.assertIs(result, True) ## Assert
+    def test_seven_characters(self):
+        password = "Abcde12"
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
