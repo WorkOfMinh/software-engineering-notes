@@ -2,6 +2,8 @@
 
 [![Python Unit Tests](https://github.com/WorkOfMinh/software-engineering-notes/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/WorkOfMinh/software-engineering-notes/actions/workflows/tests.yml)
 
+[Learning Milestones](MILESTONES.md)
+
 This repository collects Vietnamese study notes and Python exercises on software design and testing. It covers **10 design patterns** with **50 unit tests**. The help desk scenarios are fictional.
 
 [Foundation notes](notes.md) · [Learning roadmap](ROADMAP.md)
