@@ -1,6 +1,5 @@
 import unittest
-from decorator import Plain, Brackets, MaskDigits, Numbered
-
+from decorator import Plain, Brackets, MaskDigits, Numbered, Wrapper
 
 class Basic(unittest.TestCase):
     def test_wrap(self):
@@ -9,6 +8,11 @@ class Basic(unittest.TestCase):
     def test_stack(self):
         self.assertEqual(Brackets(Brackets(Plain())).render("A"), "[[A]]")
 
+    def test_wrapper_delegates_render(self):
+        inner = Brackets(Plain())
+        wrapper = Wrapper(inner)
+
+        self.assertEqual(wrapper.render("A"), "[A]")
 
 class Advanced(unittest.TestCase):
     def test_preserve_number(self):

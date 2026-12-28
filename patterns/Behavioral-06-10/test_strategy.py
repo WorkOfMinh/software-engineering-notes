@@ -12,6 +12,16 @@ class Basic(unittest.TestCase):
         s.rate = m.express
         self.assertEqual(s.quote(2), 20)
 
+    def test_invalid_weight(self):
+        for kg in (-1, 0):
+            with self.subTest(kg=kg):
+                rate = Mock()
+                shipping = m.Shipping(rate)
+
+                with self.assertRaises(ValueError):
+                    shipping.quote(kg)
+
+                rate.assert_not_called()
 
 class Advanced(unittest.TestCase):
     def test_keyword(self):

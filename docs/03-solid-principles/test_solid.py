@@ -1,5 +1,5 @@
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 
 import solid_before as old
 import solid_after as new
@@ -66,3 +66,54 @@ class TestDIP(unittest.TestCase):
         deliver = Mock()
         new.Reminder(deliver).send("Dune")
         deliver.assert_called_once_with("Return Dune")
+
+class TestWithdrawal(unittest.TestCase):
+
+    def test_withdraw_full_balance(self):
+        account = new.CurrentAccount(100)
+
+        account.withdraw(100)
+
+        self.assertEqual(account.balance, 0)
+
+    def test_invalid_withdrawal_preserves_balance(self):
+        for amount in (-1, 0, 101):
+            with self.subTest(amount=amount):
+                account = new.CurrentAccount(100)
+
+                with self.assertRaises(ValueError):
+                    account.withdraw(amount)
+
+                self.assertEqual(account.balance, 100)
+
+class TestLegacyBehavior(unittest.TestCase):
+
+    def test_unknown_role(self):
+        with self.assertRaises(ValueError):
+            old.may_borrow("guest", 0)
+
+    def test_account_withdrawal(self):
+        account = old.Account(100)
+
+        account.withdraw(40)
+
+        self.assertEqual(account.balance, 60)
+
+        with self.assertRaises(ValueError):
+            account.withdraw(61)
+
+        self.assertEqual(account.balance, 60)
+
+    def test_basic_printer(self):
+        printer = old.BasicPrinter()
+
+        self.assertEqual(printer.print_page("A"), "A")
+
+        with self.assertRaises(NotImplementedError):
+            printer.scan()
+
+    def test_reminder_output(self):
+        with patch("builtins.print") as output:
+            old.Reminder().send("Dune")
+
+        output.assert_called_once_with("Return Dune")

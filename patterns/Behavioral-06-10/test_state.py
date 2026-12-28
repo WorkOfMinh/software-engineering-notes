@@ -34,3 +34,21 @@ class Advanced(unittest.TestCase):
         t.close()
         t.reopen()
         self.assertIsInstance(t.phase, m.Open)
+
+    def test_cannot_assign_closed_ticket(self):
+        ticket = m.Ticket()
+        ticket.assign()
+        ticket.close()
+
+        with self.assertRaises(ValueError):
+            ticket.assign()
+
+        self.assertIsInstance(ticket.phase, m.Closed)
+
+    def test_cannot_reopen_open_ticket(self):
+        ticket = m.Ticket()
+
+        with self.assertRaises(ValueError):
+            ticket.reopen()
+
+        self.assertIsInstance(ticket.phase, m.Open)

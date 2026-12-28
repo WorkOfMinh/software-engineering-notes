@@ -34,4 +34,12 @@ class Advanced(unittest.TestCase):
         with self.assertRaises(ValueError):
             h.run(m.Assign(t, " "))
         self.assertEqual(h.stack, [])
-        self.assertEqual(t.owner, "A")
+
+    def test_undo_before_execute(self):
+        ticket = m.Ticket("A")
+        command = m.Assign(ticket, "B")
+
+        with self.assertRaises(ValueError):
+            command.undo()
+
+        self.assertEqual(ticket.owner, "A")
