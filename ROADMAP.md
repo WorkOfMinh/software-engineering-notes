@@ -17,7 +17,7 @@ This roadmap tracks work available for review and planned exercises. The order b
 ## Next exercises
 
 - [ ] **Top-down analysis** — Turn the existing outline into an XMind map and export an image for GitHub.
-- [ ] **Clean Code** — Show one function before and after refactoring. Run the same tests against both versions.
+- [x] **Clean Code** — Show one function before and after refactoring. Run the same tests against both versions.
 - [ ] **SOLID** — Add one example per principle and explain which change each design makes easier.
 - [ ] **Requirements engineering** — Draw the undo use case and clarify whether history survives a restart.
 - [ ] **Information architecture** — Create a sitemap and a user flow for assigning a ticket.

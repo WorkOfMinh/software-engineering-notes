@@ -4,7 +4,7 @@
 
 [Learning Milestones](MILESTONES.md)
 
-This repository collects Vietnamese study notes and Python exercises on software design and testing. It covers **10 design patterns** with **50 unit tests**. The help desk scenarios are fictional.
+The repository includes 10 design patterns, clean code refactoring exercises, and 57 Python unit tests.
 
 [Foundation notes](notes.md) · [Learning roadmap](ROADMAP.md)
 
@@ -34,6 +34,7 @@ Use Python 3.12 from the repository root. All exercises use the standard library
 python -m unittest discover -s patterns/Creational-01-02 -v
 python -m unittest discover -s patterns/Structural-03-05 -v
 python -m unittest discover -s patterns/Behavioral-06-10 -v
+python -m unittest discover -s docs/02-clean-code -v
 ```
 
 Each command should end with `OK`. All 50 tests passed locally on Windows with Python 3.12.10.
@@ -44,3 +45,4 @@ Each command should end with `OK`. All 50 tests passed locally on Windows with P
 - [Python unittest documentation](https://docs.python.org/3.12/library/unittest.html)
 
 AI tools assisted with drafting the notes and examples.
+All 57 tests passed locally on Windows with Python 3.12.10.
