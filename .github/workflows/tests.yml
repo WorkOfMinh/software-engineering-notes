@@ -36,6 +36,9 @@ jobs:
           - name: SOLID Principles
             directory: docs/03-solid-principles
 
+          - name: TDD Password Validator
+            directory: docs/05-unit-testing/tdd
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -83,6 +86,7 @@ jobs:
             "patterns/Behavioral-06-10"
             "docs/02-clean-code"
             "docs/03-solid-principles"
+            "docs/05-unit-testing/tdd"
           )
 
           python -m coverage erase
