@@ -52,3 +52,17 @@ class TestPassword(unittest.TestCase):
         result = is_valid(password)
 
         self.assertIs(result, False)
+
+    def test_password_with_space(self):
+        password = "Abcd 123"
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
+
+    def test_password_with_tab(self):
+        password = "Abcd\t123"
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
