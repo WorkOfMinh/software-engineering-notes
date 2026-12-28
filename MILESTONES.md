@@ -6,9 +6,9 @@ These checkpoints group work by topic. They describe the available evidence, not
 
 | ID | Topic | Evidence for review | Scope |
 | --- | --- | --- | --- |
-| M01 | Top-down analysis & XMind | [Decomposition outline](notes.md#top-down-approach-và-xmind) | Written outline. The editable map is a separate exercise. |
+| M01 | Top-down Approach & XMind | [Theory, functional decomposition and mind map](docs/01-top-down-approach/README.md) | Documented with a library management example and practice exercise. |
 | M02 | Requirements engineering | [User story, INVEST and acceptance criteria](notes.md#requirement-engineering) | Introductory notes. The persistence requirement is still open. |
-| M03 | SOLID | [Five principles and review questions](notes.md#solid) | Summary with examples. Dedicated refactoring exercises are pending. |
+| M03 | SOLID Principles | [Theory, before-and-after examples and unit tests](docs/03-solid-principles/README.md) | All five principles covered with 10 Python unit tests. |
 | M04 | Design patterns | [Creational](patterns/Creational-01-02/README.md) · [Structural](patterns/Structural-03-05/README.md) · [Behavioral](patterns/Behavioral-06-10/README.md) | 10 patterns with diagrams, framework references, basic and advanced exercises. Framework snippets are illustrative. |
 | M05 | Unit testing & CI | [Python test commands](README.md) · [Workflow](.github/workflows/tests.yml) | 50 pattern tests passed locally. All three CI jobs passed on the observed run. |
 | M06 | Clean Code & Code Quality | [Refactoring walkthrough and tests](docs/02-clean-code/README.md) | Independent Python example. Run its tests separately from the three pattern suites. |
