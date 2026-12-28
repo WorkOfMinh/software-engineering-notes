@@ -54,3 +54,52 @@ jobs:
             -s "${{ matrix.directory }}" \
             -p "test_*.py" \
             -v
+
+  coverage:
+    name: Code Coverage
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install coverage
+        run: python -m pip install coverage==7.18.1
+
+      - name: Run tests with coverage
+        shell: bash
+        run: |
+          set -e
+
+          directories=(
+            "patterns/Creational-01-02"
+            "patterns/Structural-03-05"
+            "patterns/Behavioral-06-10"
+            "docs/02-clean-code"
+            "docs/03-solid-principles"
+          )
+
+          python -m coverage erase
+
+          for directory in "${directories[@]}"; do
+            echo "Testing $directory"
+
+            python -m coverage run \
+              --branch \
+              --append \
+              --source=patterns,docs \
+              --omit='*/test_*.py' \
+              -m unittest discover \
+              -s "$directory" \
+              -p "test_*.py" \
+              -v
+          done
+
+      - name: Enforce minimum coverage
+        run: python -m coverage report -m --fail-under=95
