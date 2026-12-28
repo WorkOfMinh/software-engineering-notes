@@ -42,3 +42,9 @@ class TestPassword(unittest.TestCase):
 
     def test_valid_long_password(self):
         self.assertIs(is_valid("HelloWorld123"), True)
+
+    def test_accepts_uppercase_in_middle(self):
+        self.assertIs(is_valid("abcDefg12"), True)
+
+    def test_accepts_digit_in_middle(self):
+        self.assertIs(is_valid("A1bcdefgh"), True)
