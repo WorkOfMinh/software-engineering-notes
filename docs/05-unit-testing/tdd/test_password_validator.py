@@ -17,3 +17,17 @@ class TestPassword(unittest.TestCase):
         result = is_valid(password)
 
         self.assertIs(result, False)
+
+    def test_nine_characters(self):
+        password = "Abcdefg12"
+
+        result = is_valid(password)
+
+        self.assertIs(result, True)
+
+    def test_empty_password(self):
+        password = ""
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
