@@ -1,16 +1,21 @@
 # Cho mượn một bản sách
 
-## Kiểm tra bạn đọc
-
-- Xác minh hiệu lực thẻ
-- Kiểm tra đang giữ dưới 3 bản
-
-## Kiểm tra bản sách
-
-- Xác định mã bản sách
-- Kiểm tra bản còn sẵn
-
-## Ghi nhận kết quả
-
-- Khi đạt, ghi lượt mượn và cập nhật kho
-- Khi từ chối, báo lý do và giữ nguyên dữ liệu
+- 1. Kiểm tra bạn đọc
+  - Xác định mã bạn đọc
+  - Kiểm tra hiệu lực thẻ
+  - Kiểm tra hạn mức
+    - Đếm số bản đang mượn
+    - Xác nhận số bản đang mượn nhỏ hơn 3
+- 2. Kiểm tra bản sách
+  - Xác định mã bản sách
+  - Kiểm tra bản sách tồn tại
+  - Kiểm tra bản sách còn sẵn
+- 3. Xử lý kết quả
+  - Chấp nhận yêu cầu
+    - Ghi lượt mượn
+    - Đánh dấu bản sách đang được mượn
+    - Thông báo mượn thành công
+  - Từ chối yêu cầu
+    - Xác định nguyên nhân
+    - Thông báo lý do từ chối
+    - Giữ nguyên sổ mượn và trạng thái sách

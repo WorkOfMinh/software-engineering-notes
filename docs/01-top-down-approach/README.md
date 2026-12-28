@@ -18,6 +18,8 @@ Thủ thư muốn cho một bạn đọc mượn đúng một bản sách. Theo 
 
 [Tải sơ đồ XMind](examples/borrow.xmind) · [Bản Markdown dự phòng](examples/borrow.md)
 
+Chỉ chấp nhận khi xác định được bạn đọc, thẻ còn hiệu lực, bạn đọc đang giữ dưới 3 bản và bản sách yêu cầu tồn tại, còn sẵn. Nếu một điều kiện không đạt, thông báo lý do và giữ nguyên sổ mượn cùng trạng thái sách.
+
 Đường nối thể hiện quan hệ cha–con. Các nhánh cùng cấp không quy định thứ tự thực thi. Khi cần thể hiện trình tự, hãy viết một kịch bản riêng.
 
 ## 3. Từ nhánh đến điều kiện kiểm tra
@@ -26,6 +28,8 @@ Thủ thư muốn cho một bạn đọc mượn đúng một bản sách. Theo 
 |---|---|---|
 | Mượn bản thứ 3 | Thẻ hợp lệ, đang giữ 2 bản, sách còn | Ghi đúng một lượt, số bản tăng lên 3, bản vừa mượn không còn sẵn |
 | Mượn bản thứ 4 | Thẻ hợp lệ, đang giữ 3 bản, sách còn | Từ chối vì hết hạn mức, giữ nguyên sổ mượn và kho |
+| Không xác định được bạn đọc | Mã bạn đọc không tồn tại | Từ chối, giữ nguyên dữ liệu |
+| Không tìm thấy bản sách | Mã bản sách không tồn tại | Báo sai mã, giữ nguyên dữ liệu |
 | Thẻ hết hạn | Đang giữ 0 bản, sách còn | Từ chối vì thẻ hết hạn, dữ liệu giữ nguyên |
 | Hết bản | Thẻ hợp lệ, đang giữ 1 bản, bản yêu cầu đã cho mượn | Báo bản không còn sẵn, dữ liệu giữ nguyên |
 
