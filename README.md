@@ -14,8 +14,8 @@ throughout a mentorship program.
 | --- | ---: |
 | Design patterns | 10 |
 | SOLID principles | 5 |
-| Unit tests | 78 |
-| Test suites | 5 |
+| Unit tests | 88 |
+| Test suites | 6 |
 | Statement coverage | 100% |
 | Branch coverage | 100% |
 | Total coverage | 100% |
@@ -31,7 +31,7 @@ Coverage results reflect the latest documented local test run.
 | M02 | Requirements Engineering | [User stories, INVEST and acceptance criteria](notes.md#requirement-engineering) |
 | M03 | SOLID Principles | [Theory and Python examples](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | [Pattern catalog](#design-patterns) |
-| M05 | Unit Testing & CI | [Coverage analysis](docs/05-unit-testing/coverage/README.md) |
+| M05 | Unit Testing & CI | [Coverage analysis](docs/05-unit-testing/coverage/README.md) · [TDD practical](docs/05-unit-testing/tdd/README.md) |
 | M06 | Clean Code & Code Quality | [Refactoring exercises](docs/02-clean-code/README.md) |
 
 ## Start with One Example
@@ -71,7 +71,8 @@ Automated tests cover the Python implementations.
 | Behavioral Patterns | 29 |
 | Clean Code | 7 |
 | SOLID Principles | 16 |
-| Total | 78 |
+| TDD Password Validator | 10 |
+| Total | 88 |
 
 ### Run the Tests
 
@@ -85,9 +86,10 @@ python -m unittest discover -s patterns/Structural-03-05 -v
 python -m unittest discover -s patterns/Behavioral-06-10 -v
 python -m unittest discover -s docs/02-clean-code -v
 python -m unittest discover -s docs/03-solid-principles -v
+python -m unittest discover -s docs/05-unit-testing/tdd -v
 ```
 
-All five commands should finish with `OK`.
+All six commands should finish with `OK`.
 
 ### Code Coverage
 
@@ -105,7 +107,8 @@ $directories = @(
     "patterns/Structural-03-05",
     "patterns/Behavioral-06-10",
     "docs/02-clean-code",
-    "docs/03-solid-principles"
+    "docs/03-solid-principles",
+    "docs/05-unit-testing/tdd"
 )
 
 python -m coverage erase
@@ -136,7 +139,7 @@ Open `htmlcov/index.html` to inspect the detailed report.
 GitHub Actions runs automated tests on pushes and pull
 requests targeting the main branch.
 
-The workflow includes five test suites and a separate
+The workflow includes six test suites and a separate
 coverage check with a minimum threshold of 95%.
 
 - [Workflow configuration](.github/workflows/tests.yml)

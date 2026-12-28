@@ -28,8 +28,8 @@ covered in the mentorship program.
 - [x] Test Doubles
 - [x] Code Coverage
 - [x] GitHub Actions test automation
-- [ ] Verify the CI coverage quality gate
-- [ ] Test-Driven Development
+- [x] Verify the CI coverage quality gate
+- [x] Test-Driven Development
 - [ ] Testing best practices and anti-patterns
 
 ## Phase 3 — Requirements Engineering

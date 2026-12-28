@@ -15,7 +15,7 @@ AI assisted with the study materials, examples and tests.
 | M02 | Requirements Engineering | In progress | [User stories, INVEST and acceptance criteria](notes.md#requirement-engineering) |
 | M03 | SOLID Principles | Completed | [Five principles and 16 unit tests](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | Completed | [10 design patterns](README.md#design-patterns) |
-| M05 | Unit Testing & CI | In progress | [Coverage analysis](docs/05-unit-testing/coverage/README.md) · [Workflow](.github/workflows/tests.yml) |
+| M05 | Unit Testing & CI | In progress | [Coverage analysis](docs/05-unit-testing/coverage/README.md) · [TDD practical](docs/05-unit-testing/tdd/README.md) · [Workflow](.github/workflows/tests.yml) |
 | M06 | Clean Code & Code Quality | In progress | [Refactoring examples and tests](docs/02-clean-code/README.md) |
 
 ## M01 — Top-down Approach & XMind
@@ -71,9 +71,12 @@ Each pattern includes three learning outputs.
 
 | Metric | Result |
 | --- | ---: |
-| Unit tests | 78 |
-| Passed | 78 |
+| Unit tests | 88 |
+| Passed | 88 |
 | Failed | 0 |
+| Test suites | 6 |
+| Statements | 376 |
+| Branches | 58 |
 | Statement coverage | 100% |
 | Branch coverage | 100% |
 | Total coverage | 100% |
@@ -89,15 +92,41 @@ Each pattern includes three learning outputs.
 - Exception Testing
 - State Transition Testing
 - Code Coverage
+- Test-Driven Development
+- Regression Testing
+
+### Practical exercises
+
+#### Code Coverage
+
+Improved the existing test suite from 67 to 78 tests,
+increasing measured coverage from 95% to 100%.
+
+[Coverage analysis and evidence](docs/05-unit-testing/coverage/README.md)
+
+#### Test-Driven Development
+
+Implemented a password validator through incremental
+Red-Green-Refactor cycles.
+
+The exercise includes six functional requirements,
+ten unit tests, boundary cases and validation rules.
+
+- [TDD documentation](docs/05-unit-testing/tdd/README.md)
+- [Implementation](docs/05-unit-testing/tdd/password_validator.py)
+- [Unit tests](docs/05-unit-testing/tdd/test_password_validator.py)
+
+### Continuous Integration
+
+The GitHub Actions workflow runs six test suites
+and enforces a minimum combined coverage threshold of 95%.
+
+[GitHub Actions workflow](.github/workflows/tests.yml)
 
 ### Remaining topics
 
-- Test-Driven Development
-- Testing best practices and anti-patterns
-
-[Coverage analysis](docs/05-unit-testing/coverage/README.md)
-
-[GitHub Actions workflow](.github/workflows/tests.yml)
+- Testing best practices
+- Testing anti-patterns
 
 ## M06 — Clean Code & Code Quality
 
