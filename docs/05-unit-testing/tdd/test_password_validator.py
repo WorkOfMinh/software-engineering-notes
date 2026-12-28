@@ -31,3 +31,10 @@ class TestPassword(unittest.TestCase):
         result = is_valid(password)
 
         self.assertIs(result, False)
+
+    def test_missing_uppercase(self):
+        password = "abcdefg1"
+
+        result = is_valid(password)
+
+        self.assertIs(result, False)
