@@ -30,7 +30,12 @@ covered in the mentorship program.
 - [x] GitHub Actions test automation
 - [x] Verify the CI coverage quality gate
 - [x] Test-Driven Development
-- [ ] Testing best practices and anti-patterns
+- [x] TDD practical exercise
+- [x] FIRST principles
+- [x] Testing best practices and anti-patterns
+- [x] Mutation Testing fundamentals
+- [x] Mutation Testing practical exercise
+- [x] Regression Testing
 
 ## Phase 3 — Requirements Engineering
 

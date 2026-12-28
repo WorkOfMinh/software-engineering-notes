@@ -14,11 +14,12 @@ throughout a mentorship program.
 | --- | ---: |
 | Design patterns | 10 |
 | SOLID principles | 5 |
-| Unit tests | 88 |
+| Unit tests | 90 |
 | Test suites | 6 |
 | Statement coverage | 100% |
 | Branch coverage | 100% |
 | Total coverage | 100% |
+| Mutation score (5 selected mutants) | 100% |
 | Minimum CI coverage threshold | 95% |
 
 Coverage results reflect the latest documented local test run.
@@ -31,7 +32,7 @@ Coverage results reflect the latest documented local test run.
 | M02 | Requirements Engineering | [User stories, INVEST and acceptance criteria](notes.md#requirement-engineering) |
 | M03 | SOLID Principles | [Theory and Python examples](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | [Pattern catalog](#design-patterns) |
-| M05 | Unit Testing & CI | [Coverage analysis](docs/05-unit-testing/coverage/README.md) · [TDD practical](docs/05-unit-testing/tdd/README.md) |
+| M05 | Unit Testing & CI | [Theory and practical exercises](docs/05-unit-testing/README.md) |
 | M06 | Clean Code & Code Quality | [Refactoring exercises](docs/02-clean-code/README.md) |
 
 ## Start with One Example
@@ -71,8 +72,8 @@ Automated tests cover the Python implementations.
 | Behavioral Patterns | 29 |
 | Clean Code | 7 |
 | SOLID Principles | 16 |
-| TDD Password Validator | 10 |
-| Total | 88 |
+| TDD Password Validator | 12 |
+| Total | 90 |
 
 ### Run the Tests
 
@@ -133,6 +134,29 @@ python -m coverage html
 Open `htmlcov/index.html` to inspect the detailed report.
 
 [View coverage analysis and improvements](docs/05-unit-testing/coverage/README.md)
+
+### Mutation Testing
+
+An educational mutation testing experiment evaluates
+the effectiveness of the password validator test suite.
+
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Unit tests | 10 | 12 |
+| Code coverage | 100% | 100% |
+| Killed mutants | 3/5 | 5/5 |
+| Mutation score | 60% | 100% |
+
+Two additional regression tests detected previously
+surviving mutants without changing the implementation.
+
+Run the experiment from the repository root.
+
+```powershell
+python docs/05-unit-testing/mutation-testing/run_mutations.py
+```
+
+[Mutation testing analysis](docs/05-unit-testing/mutation-testing/README.md)
 
 ## Continuous Integration
 

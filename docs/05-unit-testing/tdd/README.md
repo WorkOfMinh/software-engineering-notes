@@ -59,6 +59,8 @@ and boundary cases.
 | TC08 | `Abcd 123` | False |
 | TC09 | `HelloWorld123` | True |
 | TC10 | `Abcd\t123` | False |
+| TC11 | `abcDefg12` | True |
+| TC12 | `A1bcdefgh` | True |
 
 ## Design Decisions
 
@@ -103,3 +105,18 @@ From the repository root, run
 This exercise validates string inputs using a simplified
 rule set. Production authentication systems require
 additional security considerations.
+
+## Post-TDD Improvements
+
+The initial TDD exercise produced ten unit tests.
+
+A subsequent mutation testing experiment identified
+two gaps in the original test data.
+
+Two regression tests were added to verify that
+uppercase letters and digits can appear at different
+positions within a valid password.
+
+The current suite contains twelve unit tests.
+
+[Mutation Testing Results](../mutation-testing/README.md)

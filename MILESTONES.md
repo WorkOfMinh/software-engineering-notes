@@ -15,7 +15,7 @@ AI assisted with the study materials, examples and tests.
 | M02 | Requirements Engineering | In progress | [User stories, INVEST and acceptance criteria](notes.md#requirement-engineering) |
 | M03 | SOLID Principles | Completed | [Five principles and 16 unit tests](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | Completed | [10 design patterns](README.md#design-patterns) |
-| M05 | Unit Testing & CI | In progress | [Coverage analysis](docs/05-unit-testing/coverage/README.md) · [TDD practical](docs/05-unit-testing/tdd/README.md) · [Workflow](.github/workflows/tests.yml) |
+| M05 | Unit Testing & CI | Completed | [Theory and exercises](docs/05-unit-testing/README.md) · [Workflow](.github/workflows/tests.yml) |
 | M06 | Clean Code & Code Quality | In progress | [Refactoring examples and tests](docs/02-clean-code/README.md) |
 
 ## M01 — Top-down Approach & XMind
@@ -67,12 +67,16 @@ Each pattern includes three learning outputs.
 
 ## M05 — Unit Testing & CI
 
-### Local verification
+### Learning Materials
+
+[Unit Testing Theory and Practical Exercises](docs/05-unit-testing/README.md)
+
+### Local Verification
 
 | Metric | Result |
 | --- | ---: |
-| Unit tests | 88 |
-| Passed | 88 |
+| Unit tests | 90 |
+| Passed | 90 |
 | Failed | 0 |
 | Test suites | 6 |
 | Statements | 376 |
@@ -80,12 +84,17 @@ Each pattern includes three learning outputs.
 | Statement coverage | 100% |
 | Branch coverage | 100% |
 | Total coverage | 100% |
+| Selected mutants | 5 |
+| Mutation score | 100% |
 | Minimum CI coverage threshold | 95% |
 
-### Testing techniques
+### Topics Covered
 
+- Unit Testing Fundamentals
+- Testing Levels and Types
+- Testing Pyramid
 - Arrange, Act, Assert
-- Test fixtures
+- Test Fixtures
 - Equivalence Partitioning
 - Boundary Value Analysis
 - Test Doubles
@@ -94,39 +103,56 @@ Each pattern includes three learning outputs.
 - Code Coverage
 - Test-Driven Development
 - Regression Testing
+- FIRST Principles
+- Testing Best Practices and Anti-patterns
+- Mutation Testing
+- Continuous Integration
 
-### Practical exercises
-
-#### Code Coverage
+### Practical Exercise 01 — Code Coverage
 
 Improved the existing test suite from 67 to 78 tests,
 increasing measured coverage from 95% to 100%.
 
-[Coverage analysis and evidence](docs/05-unit-testing/coverage/README.md)
+[Coverage analysis](docs/05-unit-testing/coverage/README.md)
 
-#### Test-Driven Development
+### Practical Exercise 02 — Test-Driven Development
 
 Implemented a password validator through incremental
 Red-Green-Refactor cycles.
 
-The exercise includes six functional requirements,
-ten unit tests, boundary cases and validation rules.
+The initial implementation covered six functional
+requirements with ten unit tests.
 
-- [TDD documentation](docs/05-unit-testing/tdd/README.md)
-- [Implementation](docs/05-unit-testing/tdd/password_validator.py)
-- [Unit tests](docs/05-unit-testing/tdd/test_password_validator.py)
+[TDD exercise](docs/05-unit-testing/tdd/README.md)
+
+### Practical Exercise 03 — Mutation Testing
+
+Introduced five controlled mutations to evaluate
+the effectiveness of the existing tests.
+
+The initial suite detected three mutants.
+
+Two additional regression tests improved the mutation
+score from 60% to 100% for the selected mutants.
+
+[Mutation testing experiment](docs/05-unit-testing/mutation-testing/README.md)
 
 ### Continuous Integration
 
-The GitHub Actions workflow runs six test suites
-and enforces a minimum combined coverage threshold of 95%.
+GitHub Actions runs six test suites and a separate
+coverage quality gate.
 
-[GitHub Actions workflow](.github/workflows/tests.yml)
+The minimum combined coverage threshold is 95%.
 
-### Remaining topics
+[Workflow configuration](.github/workflows/tests.yml)
 
-- Testing best practices
-- Testing anti-patterns
+### Key Findings
+
+- Test coverage and test effectiveness are distinct metrics.
+- Full coverage does not guarantee complete fault detection.
+- Boundary testing improves validation reliability.
+- Test isolation improves reproducibility.
+- Automated quality gates support continuous integration.
 
 ## M06 — Clean Code & Code Quality
 
