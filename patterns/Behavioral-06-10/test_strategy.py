@@ -1,5 +1,6 @@
 import unittest
 from unittest.mock import Mock
+
 import strategy as m
 
 

@@ -1,6 +1,7 @@
 import unittest
 from unittest.mock import Mock, call
-from facade import HomeCinema, HelpDesk
+
+from facade import HelpDesk, HomeCinema
 
 
 class Basic(unittest.TestCase):

@@ -2,7 +2,8 @@ import csv
 import io
 import json
 import unittest
-from factory_method import RoadLogistics, SeaLogistics, CsvJob, JsonJob, ExportJob
+
+from factory_method import CsvJob, ExportJob, JsonJob, RoadLogistics, SeaLogistics
 
 
 class Basic(unittest.TestCase):

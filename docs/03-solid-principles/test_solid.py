@@ -1,8 +1,8 @@
 import unittest
 from unittest.mock import Mock, patch
 
-import solid_before as old
 import solid_after as new
+import solid_before as old
 
 
 class TestSRP(unittest.TestCase):

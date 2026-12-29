@@ -1,5 +1,6 @@
 import unittest
 from concurrent.futures import ThreadPoolExecutor
+
 from singleton import Display, TicketCounter
 
 

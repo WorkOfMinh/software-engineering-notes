@@ -5,7 +5,6 @@ import sys
 import tempfile
 from pathlib import Path
 
-
 TDD_DIR = Path(__file__).resolve().parent.parent / "tdd"
 
 SOURCE_FILE = TDD_DIR / "password_validator.py"

@@ -1,7 +1,8 @@
 """Independent examples for each principle. Python 3.12."""
 
+from collections.abc import Callable
 from dataclasses import dataclass
-from typing import Callable, Protocol
+from typing import Protocol
 
 
 # S

@@ -1,6 +1,7 @@
 import unittest
 from unittest.mock import Mock
-from adapter import SensorAdapter, LegacySensor, MailAdapter, FormAdapter, Ticket
+
+from adapter import FormAdapter, LegacySensor, MailAdapter, SensorAdapter, Ticket
 
 
 class Basic(unittest.TestCase):

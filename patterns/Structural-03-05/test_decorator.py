@@ -1,5 +1,7 @@
 import unittest
-from decorator import Plain, Brackets, MaskDigits, Numbered, Wrapper
+
+from decorator import Brackets, MaskDigits, Numbered, Plain, Wrapper
+
 
 class Basic(unittest.TestCase):
     def test_wrap(self):
