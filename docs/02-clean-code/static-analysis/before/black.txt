@@ -1,0 +1,11 @@
+would reformat patterns\Creational-01-02\singleton.py
+would reformat patterns\Behavioral-06-10\test_strategy.py
+would reformat patterns\Creational-01-02\factory_method.py
+would reformat docs\05-unit-testing\mutation-testing\run_mutations.py
+would reformat patterns\Structural-03-05\test_decorator.py
+would reformat docs\03-solid-principles\test_solid.py
+would reformat patterns\Creational-01-02\test_factory_method.py
+would reformat patterns\Structural-03-05\test_facade.py
+System.Management.Automation.RemoteException
+Oh no! \U0001f4a5 \U0001f494 \U0001f4a5
+8 files would be reformatted, 21 files would be left unchanged.

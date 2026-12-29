@@ -9,3 +9,6 @@ __pycache__/
 .coverage.*
 htmlcov/
 coverage.xml
+# Static analysis caches
+.ruff_cache/
+.mypy_cache/
