@@ -1,7 +1,14 @@
 import unittest
 from unittest.mock import Mock
 
-from adapter import FormAdapter, LegacySensor, MailAdapter, SensorAdapter, Ticket
+from adapter import (
+    FormAdapter,
+    LegacySensor,
+    MailAdapter,
+    SensorAdapter,
+    Source,
+    Ticket,
+)
 
 
 class Basic(unittest.TestCase):
@@ -15,9 +22,20 @@ class Basic(unittest.TestCase):
 class Advanced(unittest.TestCase):
     def test_sources_agree(self):
         inbox, form = Mock(), Mock()
-        inbox.latest.return_value = {"message_id": " 01", "subject": " Lỗi "}
+
+        inbox.latest.return_value = {
+            "message_id": " 01",
+            "subject": " Lỗi ",
+        }
+
         form.fetch_pair.return_value = ("01", "Lỗi")
-        for source in [MailAdapter(inbox), FormAdapter(form)]:
+
+        sources: list[Source] = [
+            MailAdapter(inbox),
+            FormAdapter(form),
+        ]
+
+        for source in sources:
             self.assertEqual(source.read(), Ticket("01", "Lỗi"))
 
     def test_missing_subject(self):

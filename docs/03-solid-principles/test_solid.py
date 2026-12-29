@@ -60,7 +60,7 @@ class TestISP(unittest.TestCase):
 
 class TestDIP(unittest.TestCase):
     def test_in_memory_delivery(self):
-        messages = []
+        messages: list[str] = []
         new.Reminder(messages.append).send("Dune")
         self.assertEqual(messages, ["Return Dune"])
 
