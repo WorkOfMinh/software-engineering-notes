@@ -1,0 +1,26 @@
+﻿docs/02-clean-code/before.py:
+    h1: 4
+    h2: 11
+    N1: 9
+    N2: 18
+    vocabulary: 15
+    length: 27
+    calculated_length: 46.053747805010275
+    volume: 105.48604608143
+    difficulty: 3.272727272727273
+    effort: 345.22705990286187
+    time: 19.179281105714548
+    bugs: 0.03516201536047667
+docs/02-clean-code/after.py:
+    h1: 4
+    h2: 8
+    N1: 6
+    N2: 12
+    vocabulary: 12
+    length: 18
+    calculated_length: 32.0
+    volume: 64.52932501298082
+    difficulty: 3.0
+    effort: 193.58797503894246
+    time: 10.75488750216347
+    bugs: 0.02150977500432694

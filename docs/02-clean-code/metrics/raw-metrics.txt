@@ -1,0 +1,24 @@
+﻿docs/02-clean-code/before.py
+    LOC: 10
+    LLOC: 10
+    SLOC: 10
+    Comments: 0
+    Single comments: 0
+    Multi: 0
+    Blank: 0
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
+docs/02-clean-code/after.py
+    LOC: 15
+    LLOC: 11
+    SLOC: 9
+    Comments: 0
+    Single comments: 1
+    Multi: 0
+    Blank: 5
+    - Comment Stats
+        (C % L): 0%
+        (C % S): 0%
+        (C + M % L): 0%
