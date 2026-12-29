@@ -1,0 +1,10 @@
+1 file would be reformatted
+--- docs\05-unit-testing\tdd\test_password_validator.py
++++ docs\05-unit-testing\tdd\test_password_validator.py
+@@ -4,7 +4,6 @@
+
+ class TestPassword(unittest.TestCase):
+-
+     # Boundary Value Analysis
+
+     def test_empty_password(self):
