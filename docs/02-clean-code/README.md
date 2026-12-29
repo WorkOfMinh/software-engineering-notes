@@ -40,3 +40,22 @@ Viết thêm một test cho loại khách 3 giảm 15%. Dự đoán phiên bản
 - [PEP 8](https://peps.python.org/pep-0008/)
 - [Refactoring](https://refactoring.com/)
 - [Python unittest](https://docs.python.org/3.12/library/unittest.html)
+
+## Code Quality Analysis
+
+A before-and-after refactoring analysis was conducted
+using Radon 6.0.1.
+
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Source Lines of Code | 10 | 9 |
+| Maximum Cyclomatic Complexity | 5 | 4 |
+| Average Cyclomatic Complexity | 5.00 | 2.50 |
+| Estimated Cognitive Complexity | 7 | 3 |
+| Maintainability Index | 63.35 | 64.07 |
+| Halstead Volume | 105.49 | 64.53 |
+| Halstead Effort | 345.23 | 193.59 |
+
+All seven regression tests passed.
+
+[Full Code Quality Analysis](metrics/README.md)

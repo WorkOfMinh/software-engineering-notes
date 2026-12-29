@@ -14,7 +14,18 @@ covered in the mentorship program.
 - [x] Refactoring
 - [x] SOLID principles
 - [x] 10 Design Patterns
+- [x] Refactoring techniques
+- [x] Code quality metrics
+- [x] Cyclomatic Complexity
+- [x] Cognitive Complexity
+- [x] Maintainability Index
+- [x] Halstead metrics
+- [x] Radon practical analysis
+- [ ] Static Code Analysis fundamentals
+- [ ] Linting and Formatting
+- [ ] Static Type Checking
 - [ ] Automated code quality checks
+- [ ] Code Review practical
 
 ## Phase 2 — Software Testing
 

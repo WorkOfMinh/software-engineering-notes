@@ -16,7 +16,7 @@ AI assisted with the study materials, examples and tests.
 | M03 | SOLID Principles | Completed | [Five principles and 16 unit tests](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | Completed | [10 design patterns](README.md#design-patterns) |
 | M05 | Unit Testing & CI | Completed | [Theory and exercises](docs/05-unit-testing/README.md) · [Workflow](.github/workflows/tests.yml) |
-| M06 | Clean Code & Code Quality | In progress | [Refactoring examples and tests](docs/02-clean-code/README.md) |
+| M06 | Clean Code & Code Quality | In progress | [Refactoring](docs/02-clean-code/README.md) · [Quality metrics](docs/02-clean-code/metrics/README.md) |
 
 ## M01 — Top-down Approach & XMind
 
@@ -156,19 +156,49 @@ The minimum combined coverage threshold is 95%.
 
 ## M06 — Clean Code & Code Quality
 
+### Topics Covered
+
 - Meaningful naming
-- Separation of responsibilities
-- Refactoring
-- Behavior preservation
-- Seven regression tests
+- Clean Code principles
+- DRY, KISS and YAGNI
+- Separation of Concerns
+- Refactoring techniques
+- Guard clauses
+- Code quality metrics
+- Cyclomatic Complexity
+- Cognitive Complexity
+- Maintainability Index
+- Halstead metrics
+- Regression testing
 
-Further exercises will cover automated code quality checks.
+### Practical Exercise 01 — Refactoring
 
-## Review questions
+Refactored a pricing calculation while preserving
+the original function entry point.
 
-- M01 — How can a complex requirement be decomposed?
-- M02 — What makes a requirement testable?
-- M03 — Which design changes improve maintainability?
-- M04 — When should a design pattern be introduced?
-- M05 — Why can fully covered code still contain defects?
-- M06 — How can behavior be preserved during refactoring?
+Seven regression tests verify the selected input scenarios.
+
+[Refactoring exercise](docs/02-clean-code/README.md)
+
+### Practical Exercise 02 — Code Quality Analysis
+
+Compared the original and refactored implementations
+using Radon 6.0.1.
+
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Maximum CC | 5 | 4 |
+| Average CC | 5.00 | 2.50 |
+| Estimated Cognitive Complexity | 7 | 3 |
+| Maintainability Index | 63.35 | 64.07 |
+| Halstead Effort | 345.23 | 193.59 |
+
+[Full metrics report](docs/02-clean-code/metrics/README.md)
+
+### Remaining Topics
+
+- Static Code Analysis
+- Linting and Formatting
+- Static Type Checking
+- Automated Code Quality Checks
+- Code Review
