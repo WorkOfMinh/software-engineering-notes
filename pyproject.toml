@@ -1,0 +1,81 @@
+# ============================================================
+# Ruff — General configuration
+# ============================================================
+
+[tool.ruff]
+target-version = "py312"
+line-length = 88
+indent-width = 4
+
+# ============================================================
+# Ruff — Linting
+# ============================================================
+
+[tool.ruff.lint]
+select = [
+    "E4",   # Import-related style errors
+    "E7",   # Statement-related style errors
+    "E9",   # Runtime-related errors
+    "F",    # Pyflakes
+    "I",    # Import sorting
+    "B",    # Flake8-bugbear
+    "C90",  # McCabe complexity
+    "N",    # Naming conventions
+    "SIM",  # Code simplification
+    "UP",   # Python modernization
+]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.per-file-ignores]
+# Preserve the intentionally nested conditions
+# used in the Clean Code refactoring exercise.
+"docs/02-clean-code/before.py" = ["SIM102"]
+
+# ============================================================
+# Ruff — Formatting
+# ============================================================
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+skip-magic-trailing-comma = false
+line-ending = "auto"
+
+# ============================================================
+# Mypy — Static type checking
+# ============================================================
+
+[tool.mypy]
+python_version = "3.12"
+
+check_untyped_defs = true
+show_error_codes = true
+pretty = false
+
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unused_configs = true
+
+no_implicit_optional = true
+
+# ============================================================
+# Coverage.py — Test coverage
+# ============================================================
+
+[tool.coverage.run]
+branch = true
+
+source = [
+    "patterns",
+    "docs",
+]
+
+omit = [
+    "*/test_*.py",
+]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 95
