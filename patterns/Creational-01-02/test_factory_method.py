@@ -16,8 +16,9 @@ class Basic(unittest.TestCase):
 
 class Advanced(unittest.TestCase):
     def test_json(self):
-        self.assertEqual(json.loads(JsonJob().export(" 01 ", " Lỗi ")),
-                         {"id": "01", "title": "Lỗi"})
+        self.assertEqual(
+            json.loads(JsonJob().export(" 01 ", " Lỗi ")), {"id": "01", "title": "Lỗi"}
+        )
 
     def test_csv(self):
         title = 'Lỗi, "A"\nB'

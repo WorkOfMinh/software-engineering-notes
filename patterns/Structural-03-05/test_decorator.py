@@ -16,6 +16,7 @@ class Basic(unittest.TestCase):
 
         self.assertEqual(wrapper.render("A"), "[A]")
 
+
 class Advanced(unittest.TestCase):
     def test_preserve_number(self):
         view = MaskDigits(Numbered(Plain(), 7))

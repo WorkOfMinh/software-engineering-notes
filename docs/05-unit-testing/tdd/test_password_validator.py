@@ -4,7 +4,6 @@ from password_validator import is_valid
 
 
 class TestPassword(unittest.TestCase):
-
     # Boundary Value Analysis
 
     def test_empty_password(self):

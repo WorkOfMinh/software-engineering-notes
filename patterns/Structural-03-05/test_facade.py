@@ -20,9 +20,14 @@ class Advanced(unittest.TestCase):
 
     def test_success(self):
         self.assertEqual(self.desk.submit(" Wifi "), ("T1", "notified"))
-        self.assertEqual(self.app.mock_calls, [
-            call.classifier.route("Wifi"), call.store.save("Wifi", "IT"),
-            call.notifier.send("T1", "IT")])
+        self.assertEqual(
+            self.app.mock_calls,
+            [
+                call.classifier.route("Wifi"),
+                call.store.save("Wifi", "IT"),
+                call.notifier.send("T1", "IT"),
+            ],
+        )
 
     def test_empty(self):
         with self.assertRaises(ValueError):

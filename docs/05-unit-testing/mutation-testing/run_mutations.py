@@ -16,22 +16,18 @@ MUTATIONS = {
         "len(password) < MIN_PASSWORD_LENGTH",
         "len(password) <= MIN_PASSWORD_LENGTH",
     ),
-
     "M2 - Uppercase position": (
         "any(char.isupper() for char in password)",
         "password[0].isupper()",
     ),
-
     "M3 - Remove lowercase validation": (
         "not any(char.islower() for char in password)",
         "False",
     ),
-
     "M4 - Digit position": (
         "any(char.isdigit() for char in password)",
         "password[-1].isdigit()",
     ),
-
     "M5 - Whitespace validation": (
         "any(char.isspace() for char in password)",
         '" " in password',
@@ -76,9 +72,7 @@ def create_mutant(source: str, old: str, new: str):
     """Apply exactly one mutation."""
 
     if source.count(old) != 1:
-        raise ValueError(
-            f"Expected exactly one matching expression: {old}"
-        )
+        raise ValueError(f"Expected exactly one matching expression: {old}")
 
     return source.replace(old, new, 1)
 
@@ -119,9 +113,7 @@ def main():
 
         else:
             print(output)
-            raise SystemExit(
-                f"Unexpected test execution error: {name}"
-            )
+            raise SystemExit(f"Unexpected test execution error: {name}")
 
         print(f"{name:<38} {status}")
 

@@ -24,6 +24,7 @@ class Basic(unittest.TestCase):
 
                 rate.assert_not_called()
 
+
 class Advanced(unittest.TestCase):
     def test_keyword(self):
         self.assertEqual(m.Router(m.by_keywords).route("WiFi"), "IT")

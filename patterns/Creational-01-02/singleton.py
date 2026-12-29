@@ -1,9 +1,11 @@
 """01 Basic: one shared display. 03 Advanced: a thread-safe counter."""
+
 from threading import Lock
 
 
 class Display:
     """Single-thread example only."""
+
     _instance = None
 
     def __new__(cls):

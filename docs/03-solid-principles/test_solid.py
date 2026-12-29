@@ -19,8 +19,10 @@ class TestOCP(unittest.TestCase):
     def test_existing_limits(self):
         for role, maximum in (("student", 3), ("teacher", 5)):
             for count in (maximum - 1, maximum):
-                self.assertEqual(new.may_borrow(count, new.limit(maximum)),
-                                 old.may_borrow(role, count))
+                self.assertEqual(
+                    new.may_borrow(count, new.limit(maximum)),
+                    old.may_borrow(role, count),
+                )
 
     def test_freeze_without_changing_caller(self):
         self.assertFalse(new.may_borrow(0, lambda count: False))
@@ -67,8 +69,8 @@ class TestDIP(unittest.TestCase):
         new.Reminder(deliver).send("Dune")
         deliver.assert_called_once_with("Return Dune")
 
-class TestWithdrawal(unittest.TestCase):
 
+class TestWithdrawal(unittest.TestCase):
     def test_withdraw_full_balance(self):
         account = new.CurrentAccount(100)
 
@@ -86,8 +88,8 @@ class TestWithdrawal(unittest.TestCase):
 
                 self.assertEqual(account.balance, 100)
 
-class TestLegacyBehavior(unittest.TestCase):
 
+class TestLegacyBehavior(unittest.TestCase):
     def test_unknown_role(self):
         with self.assertRaises(ValueError):
             old.may_borrow("guest", 0)
