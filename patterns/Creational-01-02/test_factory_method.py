@@ -28,9 +28,11 @@ class Advanced(unittest.TestCase):
     def test_validation(self):
         for job in (CsvJob(), JsonJob()):
             for values in ((" ", "OK"), ("01", " ")):
-                with self.subTest(job=job, values=values):
-                    with self.assertRaises(ValueError):
-                        job.export(*values)
+                with (
+                    self.subTest(job=job, values=values),
+                    self.assertRaises(ValueError),
+                ):
+                    job.export(*values)
 
     def test_extension(self):
         class TextWriter:
