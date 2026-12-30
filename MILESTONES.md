@@ -16,7 +16,7 @@ AI assisted with the study materials, examples and tests.
 | M03 | SOLID Principles | Completed | [Five principles and 16 unit tests](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | Completed | [10 design patterns](README.md#design-patterns) |
 | M05 | Unit Testing & CI | Completed | [Theory and exercises](docs/05-unit-testing/README.md) · [Workflow](.github/workflows/tests.yml) |
-| M06 | Clean Code & Code Quality | In progress | [Refactoring](docs/02-clean-code/README.md) · [Quality metrics](docs/02-clean-code/metrics/README.md) |
+| M06 | Clean Code & Code Quality | CI verification pending | [Refactoring](docs/02-clean-code/README.md) · [Quality metrics](docs/02-clean-code/metrics/README.md) · [Static analysis](docs/02-clean-code/static-analysis/README.md) · [Code review](docs/02-clean-code/code-review.md) |
 
 ## M01 — Top-down Approach & XMind
 
@@ -79,8 +79,8 @@ Each pattern includes three learning outputs.
 | Passed | 90 |
 | Failed | 0 |
 | Test suites | 6 |
-| Statements | 376 |
-| Branches | 58 |
+| Statements | 381 |
+| Branches | 56 |
 | Statement coverage | 100% |
 | Branch coverage | 100% |
 | Total coverage | 100% |
@@ -195,10 +195,68 @@ using Radon 6.0.1.
 
 [Full metrics report](docs/02-clean-code/metrics/README.md)
 
-### Remaining Topics
+### Practical Exercise 03 — Static Code Analysis
 
-- Static Code Analysis
-- Linting and Formatting
-- Static Type Checking
-- Automated Code Quality Checks
-- Code Review
+Established a baseline using Ruff, Black and Mypy.
+
+Applied automatic fixes, manual refactoring and explicit
+type annotations across the existing Python examples.
+
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Reported lint violations | 18 | 0 |
+| Intentional lint exceptions | 0 | 1 |
+| Static type errors | 11 | 0 |
+| Unformatted files | 9 | 0 |
+| Formatting compliance | 68.97% | 100% |
+| Validator complexity | 10 | 9 |
+| Validator maintainability | 64.53 | 65.44 |
+
+[Static analysis report](docs/02-clean-code/static-analysis/README.md)
+
+### Practical Exercise 04 — Formatting and Type Safety
+
+- Compared Ruff Formatter and Black.
+- Selected Ruff as the primary formatter.
+- Applied explicit type annotations.
+- Distinguished class and instance variables.
+- Applied structural typing through Protocol.
+- Reviewed type inference and generic collections.
+
+[Formatting comparison](docs/02-clean-code/static-analysis/formatting/README.md)
+
+### Practical Exercise 05 — Automated Quality Gates
+
+Centralized quality settings in pyproject.toml.
+
+Extended GitHub Actions with automated checks for:
+
+- Unit testing
+- Statement and branch coverage
+- Ruff linting
+- Ruff formatting
+- Mypy type checking
+- Mutation testing
+
+[Configuration](pyproject.toml)
+· [Workflow](.github/workflows/tests.yml)
+
+### Practical Exercise 06 — Code Review
+
+Reviewed the CI workflow and documented five findings
+covering consistency, maintainability, test discovery,
+failure handling and workflow naming.
+
+Recorded resolutions, deferred improvements and
+implementation trade-offs.
+
+[Code review report](docs/02-clean-code/code-review.md)
+
+### Key Takeaways
+
+- Code quality requires multiple complementary checks.
+- Refactoring should preserve observable behavior.
+- Static analysis can identify issues missed by unit tests.
+- Quality metrics require contextual interpretation.
+- Automated quality gates improve consistency.
+- Review findings should include evidence and justification.

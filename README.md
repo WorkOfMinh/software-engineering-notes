@@ -1,6 +1,6 @@
 # Software Engineering Notes
 
-[![Python Unit Tests](https://github.com/WorkOfMinh/software-engineering-notes/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/WorkOfMinh/software-engineering-notes/actions/workflows/tests.yml)
+[![Python Code Quality](https://github.com/WorkOfMinh/software-engineering-notes/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/WorkOfMinh/software-engineering-notes/actions/workflows/tests.yml)
 
 A collection of software engineering notes, practical
 exercises, diagrams and automated tests developed
@@ -19,10 +19,19 @@ throughout a mentorship program.
 | Statement coverage | 100% |
 | Branch coverage | 100% |
 | Total coverage | 100% |
-| Mutation score (5 selected mutants) | 100% |
-| Minimum CI coverage threshold | 95% |
+| Selected mutations | 5 |
+| Mutation score | 100% |
+| Python files analyzed | 29 |
+| Reported lint violations | 0 |
+| Documented lint exceptions | 1 |
+| Static type errors | 0 |
+| Formatting compliance | 100% |
+| Configured CI jobs | 11 |
 
-Coverage results reflect the latest documented local test run.
+Results reflect the latest recorded local analysis and
+the configured measurement scope.
+
+[Static analysis report](docs/02-clean-code/static-analysis/README.md)
 
 ## Learning Topics
 
@@ -33,7 +42,7 @@ Coverage results reflect the latest documented local test run.
 | M03 | SOLID Principles | [Theory and Python examples](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | [Pattern catalog](#design-patterns) |
 | M05 | Unit Testing & CI | [Theory and practical exercises](docs/05-unit-testing/README.md) |
-| M06 | Clean Code & Code Quality | [Refactoring exercises](docs/02-clean-code/README.md) |
+| M06 | Clean Code & Code Quality | [Refactoring](docs/02-clean-code/README.md) · [Metrics](docs/02-clean-code/metrics/README.md) · [Static Analysis](docs/02-clean-code/static-analysis/README.md) · [Code Review](docs/02-clean-code/code-review.md) |
 
 ## Start with One Example
 
@@ -158,16 +167,80 @@ python docs/05-unit-testing/mutation-testing/run_mutations.py
 
 [Mutation testing analysis](docs/05-unit-testing/mutation-testing/README.md)
 
+## Code Quality
+
+The repository uses automated checks and practical exercises
+to evaluate maintainability, readability and type safety.
+
+| Tool | Purpose |
+| --- | --- |
+| Ruff | Linting, import sorting and formatting |
+| Black | Formatter comparison |
+| Mypy | Static type checking |
+| Radon | Complexity and maintainability analysis |
+| Coverage.py | Statement and branch coverage |
+| unittest | Unit and regression testing |
+
+### Configuration
+
+Quality settings are centralized in
+[pyproject.toml](pyproject.toml).
+
+### Install development tools
+
+```powershell
+python -m pip install ruff==0.17.8 mypy==2.5.0 coverage==7.18.1 radon==6.0.1
+```
+
+Black is optional and was used for the formatter comparison.
+
+### Run static analysis
+
+```powershell
+$pyFiles = @(git ls-files -- 'patterns/*.py' 'docs/*.py')
+
+if ($pyFiles.Count -eq 0) {
+    throw "No tracked Python files found"
+}
+
+python -m ruff check patterns docs
+
+python -m ruff format --check @pyFiles
+
+python -m mypy patterns docs
+
+python -m radon cc patterns docs -s -a
+
+python -m radon mi patterns docs -s
+```
+
+### Practical reports
+
+- [Code quality metrics](docs/02-clean-code/metrics/README.md)
+- [Static analysis and improvement report](docs/02-clean-code/static-analysis/README.md)
+- [Ruff and Black comparison](docs/02-clean-code/static-analysis/formatting/README.md)
+- [Code review findings](docs/02-clean-code/code-review.md)
+
 ## Continuous Integration
 
-GitHub Actions runs automated tests on pushes and pull
-requests targeting the main branch.
+GitHub Actions runs automated quality checks on pushes
+and pull requests targeting the main branch.
 
-The workflow includes six test suites and a separate
-coverage check with a minimum threshold of 95%.
+The workflow also supports manual execution.
+
+| Job group | Jobs | Acceptance criteria |
+| --- | ---: | --- |
+| Unit testing | 6 | All test suites pass |
+| Code coverage | 1 | Combined coverage of at least 95% |
+| Ruff lint | 1 | No violations under configured rules |
+| Ruff format | 1 | All tracked Python files formatted |
+| Mypy | 1 | No reported type errors |
+| Mutation testing | 1 | All five selected mutants detected |
+| Total | 11 | All configured checks pass |
 
 - [Workflow configuration](.github/workflows/tests.yml)
 - [GitHub Actions history](https://github.com/WorkOfMinh/software-engineering-notes/actions)
+- [Code quality configuration](pyproject.toml)
 
 ## References
 

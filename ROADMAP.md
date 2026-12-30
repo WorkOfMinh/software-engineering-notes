@@ -21,11 +21,20 @@ covered in the mentorship program.
 - [x] Maintainability Index
 - [x] Halstead metrics
 - [x] Radon practical analysis
-- [ ] Static Code Analysis fundamentals
-- [ ] Linting and Formatting
-- [ ] Static Type Checking
+- [x] Static Code Analysis fundamentals
+- [x] Linting and Formatting
+- [x] Static Type Checking
 - [ ] Automated code quality checks
-- [ ] Code Review practical
+- [x] Code Review practical
+
+### Practical Evidence
+
+- [Clean Code and refactoring](docs/02-clean-code/README.md)
+- [Quality metrics](docs/02-clean-code/metrics/README.md)
+- [Static analysis](docs/02-clean-code/static-analysis/README.md)
+- [Formatter comparison](docs/02-clean-code/static-analysis/formatting/README.md)
+- [Code review](docs/02-clean-code/code-review.md)
+- [Automated workflow](.github/workflows/tests.yml)
 
 ## Phase 2 — Software Testing
 
