@@ -62,18 +62,19 @@ covered in the mentorship program.
 - [x] User Story fundamentals
 - [x] INVEST principles
 - [x] Acceptance Criteria fundamentals
-- [ ] Functional requirements
-- [ ] Non-functional requirements
-- [ ] Requirements specification
-- [ ] Use Case Diagram
-- [ ] Use Case Specification
-- [ ] Requirements validation
+- [x] Functional requirements
+- [x] Non-functional requirements
+- [x] Requirements specification
+- [x] Use Case Diagram
+- [x] Use Case Specification
+- [x] [Traceability review](docs/04-requirements-engineering/hotel-booking/traceability-matrix.md)
+- [ ] Requirements validation with stakeholders
 
 ## Phase 4 — Information Architecture & UX
 
-- [ ] Information Architecture
-- [ ] Sitemap
-- [ ] User Flow
+- [x] Information Architecture
+- [x] Sitemap
+- [x] User Flow
 - [ ] Wireframes
 - [ ] UI and UX fundamentals
 - [ ] Interface requirements

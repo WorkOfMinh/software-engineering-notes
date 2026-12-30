@@ -130,6 +130,16 @@ These assumptions require validation.
 
 ## 10. Related Documents
 
+### Requirements and verification
+
+- [Functional requirements](requirements/functional-requirements.md) · [Quality targets](requirements/non-functional-requirements.md) · [Business rules](requirements/business-rules.md)
+- [Use case diagram](use-cases.md) · [Detailed specifications](use-cases/)
+- [User stories and Gherkin scenarios](user-stories/README.md)
+- [Sitemap](information-architecture/README.md) · [Guest flows](user-flows/README.md)
+- [Traceability matrix and open gaps](traceability-matrix.md)
+
+### Analysis and diagrams
+
 - [Stakeholder Analysis](stakeholders.md)
 - [Functional Decomposition](functional-decomposition.md)
 - [Functional Decomposition Diagram](diagrams/functional-decomposition.png)

@@ -12,7 +12,7 @@ AI assisted with the study materials, examples and tests.
 | ID | Topic | Status | Evidence |
 | --- | --- | --- | --- |
 | M01 | Top-down Approach & XMind | Completed | [Theory and functional decomposition](docs/01-top-down-approach/README.md) |
-| M02 | Requirements Engineering | In progress | [User stories, INVEST and acceptance criteria](notes.md#requirement-engineering) |
+| M02 | Requirements Engineering | Ready for review | [Hotel booking case study](docs/04-requirements-engineering/hotel-booking/README.md) · [Traceability matrix](docs/04-requirements-engineering/hotel-booking/traceability-matrix.md) |
 | M03 | SOLID Principles | Completed | [Five principles and 16 unit tests](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | Completed | [10 design patterns](README.md#design-patterns) |
 | M05 | Unit Testing & CI | Completed | [Theory and exercises](docs/05-unit-testing/README.md) · [Workflow](.github/workflows/tests.yml) |
@@ -32,13 +32,14 @@ AI assisted with the study materials, examples and tests.
 
 ## M02 — Requirements Engineering
 
-- User stories
-- Use cases
-- INVEST principles
-- Acceptance criteria
+[Case study](docs/04-requirements-engineering/hotel-booking/README.md) · [Open questions and coverage gaps](docs/04-requirements-engineering/hotel-booking/traceability-matrix.md)
 
-Further practice is planned for requirement specifications,
-use case diagrams and information architecture.
+- 8 stakeholders, 12 stakeholder needs and 10 functional groups.
+- 20 functional requirements, 7 quality targets and 12 proposed rules.
+- 13 use cases, 4 detailed specifications, 10 stories and 21 written scenarios.
+- A sitemap and four guest flows.
+
+The review found 9 direct examples, 4 partial matches, 6 gaps and 1 pending scope decision across 20 functional requirements. The scenarios have not been executed. Stakeholder validation remains open.
 
 ## M03 — SOLID Principles
 

@@ -38,7 +38,7 @@ the configured measurement scope.
 | ID | Topic | Learning Materials |
 | --- | --- | --- |
 | M01 | Top-down Approach & XMind | [Theory and functional decomposition](docs/01-top-down-approach/README.md) |
-| M02 | Requirements Engineering | [User stories, INVEST and acceptance criteria](notes.md#requirement-engineering) |
+| M02 | Requirements Engineering | [Hotel booking case study](docs/04-requirements-engineering/hotel-booking/README.md) · [Traceability matrix](docs/04-requirements-engineering/hotel-booking/traceability-matrix.md) |
 | M03 | SOLID Principles | [Theory and Python examples](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | [Pattern catalog](#design-patterns) |
 | M05 | Unit Testing & CI | [Theory and practical exercises](docs/05-unit-testing/README.md) |
