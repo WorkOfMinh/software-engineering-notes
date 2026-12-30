@@ -24,7 +24,7 @@ covered in the mentorship program.
 - [x] Static Code Analysis fundamentals
 - [x] Linting and Formatting
 - [x] Static Type Checking
-- [ ] Automated code quality checks
+- [x] Automated code quality checks
 - [x] Code Review practical
 
 ### Practical Evidence

@@ -16,7 +16,7 @@ AI assisted with the study materials, examples and tests.
 | M03 | SOLID Principles | Completed | [Five principles and 16 unit tests](docs/03-solid-principles/README.md) |
 | M04 | Design Patterns | Completed | [10 design patterns](README.md#design-patterns) |
 | M05 | Unit Testing & CI | Completed | [Theory and exercises](docs/05-unit-testing/README.md) · [Workflow](.github/workflows/tests.yml) |
-| M06 | Clean Code & Code Quality | CI verification pending | [Refactoring](docs/02-clean-code/README.md) · [Quality metrics](docs/02-clean-code/metrics/README.md) · [Static analysis](docs/02-clean-code/static-analysis/README.md) · [Code review](docs/02-clean-code/code-review.md) |
+| M06 | Clean Code & Code Quality | Completed | [Refactoring](docs/02-clean-code/README.md) · [Quality metrics](docs/02-clean-code/metrics/README.md) · [Static analysis](docs/02-clean-code/static-analysis/README.md) · [Code review](docs/02-clean-code/code-review.md) |
 
 ## M01 — Top-down Approach & XMind
 
@@ -260,3 +260,25 @@ implementation trade-offs.
 - Quality metrics require contextual interpretation.
 - Automated quality gates improve consistency.
 - Review findings should include evidence and justification.
+
+### CI Verification
+
+The updated Python Code Quality workflow completed
+successfully on GitHub Actions.
+
+| Metric | Result |
+| --- | --- |
+| Workflow | Python Code Quality |
+| Workflow run | #11 |
+| Commit | c40c735 |
+| Branch | main |
+| Successful jobs | 11/11 |
+| Failed jobs | 0 |
+| Execution time | 32 seconds |
+| Status | Passed |
+
+The workflow verified six unit test suites, static analysis,
+formatting, type checking, coverage and mutation testing.
+
+[Verified commit](https://github.com/WorkOfMinh/software-engineering-notes/commit/c40c735)
+· [CI history](https://github.com/WorkOfMinh/software-engineering-notes/actions)
