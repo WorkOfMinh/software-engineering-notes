@@ -1,0 +1,20 @@
+=== BASELINE ===
+Original implementation: PASSED
+
+=== MUTATION RESULTS ===
+M1 - Length boundary                   KILLED
+  FAIL: test_eight_characters (test_password_validator.TestPassword.test_eight_characters)
+M2 - Uppercase position                KILLED
+  FAIL: test_accepts_uppercase_in_middle (test_password_validator.TestPassword.test_accepts_uppercase_in_middle)
+M3 - Remove lowercase validation       KILLED
+  FAIL: test_missing_lowercase (test_password_validator.TestPassword.test_missing_lowercase)
+M4 - Digit position                    KILLED
+  FAIL: test_accepts_digit_in_middle (test_password_validator.TestPassword.test_accepts_digit_in_middle)
+M5 - Whitespace validation             KILLED
+  FAIL: test_password_with_tab (test_password_validator.TestPassword.test_password_with_tab)
+
+=== SUMMARY ===
+Total mutants : 5
+Killed        : 5
+Survived      : 0
+Mutation score: 100.00%

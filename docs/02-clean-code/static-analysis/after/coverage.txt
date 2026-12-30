@@ -1,0 +1,19 @@
+Name                                             Stmts   Miss Branch BrPart  Cover   Missing
+--------------------------------------------------------------------------------------------
+docs\02-clean-code\after.py                          9      0      2      0   100%
+docs\02-clean-code\before.py                        10      0      8      0   100%
+docs\03-solid-principles\solid_after.py             33      0      2      0   100%
+docs\03-solid-principles\solid_before.py            29      0      6      0   100%
+docs\05-unit-testing\tdd\password_validator.py      11      0      8      0   100%
+patterns\Behavioral-06-10\chain.py                  18      0      4      0   100%
+patterns\Behavioral-06-10\command.py                41      0      6      0   100%
+patterns\Behavioral-06-10\observer.py               20      0      6      0   100%
+patterns\Behavioral-06-10\state.py                  36      0      0      0   100%
+patterns\Behavioral-06-10\strategy.py               22      0      4      0   100%
+patterns\Creational-01-02\factory_method.py         44      0      2      0   100%
+patterns\Creational-01-02\singleton.py              29      0      4      0   100%
+patterns\Structural-03-05\adapter.py                34      0      2      0   100%
+patterns\Structural-03-05\decorator.py              22      0      0      0   100%
+patterns\Structural-03-05\facade.py                 23      0      2      0   100%
+--------------------------------------------------------------------------------------------
+TOTAL                                              381      0     56      0   100%

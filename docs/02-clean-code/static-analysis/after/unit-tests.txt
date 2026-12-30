@@ -1,0 +1,46 @@
+=== patterns/Creational-01-02 ===
+..........
+----------------------------------------------------------------------
+Ran 10 tests in 0.014s
+System.Management.Automation.RemoteException
+OK
+
+=== patterns/Structural-03-05 ===
+................
+----------------------------------------------------------------------
+Ran 16 tests in 0.002s
+System.Management.Automation.RemoteException
+OK
+
+=== patterns/Behavioral-06-10 ===
+.............................
+----------------------------------------------------------------------
+Ran 29 tests in 0.001s
+System.Management.Automation.RemoteException
+OK
+
+=== docs/02-clean-code ===
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+System.Management.Automation.RemoteException
+OK
+
+=== docs/03-solid-principles ===
+................
+----------------------------------------------------------------------
+Ran 16 tests in 0.002s
+System.Management.Automation.RemoteException
+OK
+
+=== docs/05-unit-testing/tdd ===
+............
+----------------------------------------------------------------------
+Ran 12 tests in 0.000s
+System.Management.Automation.RemoteException
+OK
+
+=== SUMMARY ===
+Test suites: 6
+Total tests: 90
+All suites passed
