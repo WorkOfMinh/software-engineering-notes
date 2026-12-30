@@ -125,9 +125,15 @@ These assumptions require validation.
 - How is room readiness confirmed after check-out?
 - Which reports are required by management?
 
+- Should the system prevent both duplicate booking requests and overbooking?
+- Should operational monitoring be managed internally or by an external service?
+
 ## 10. Related Documents
 
 - [Stakeholder Analysis](stakeholders.md)
+- [Functional Decomposition](functional-decomposition.md)
+- [Functional Decomposition Diagram](diagrams/functional-decomposition.png)
+- [Editable XMind Diagram](diagrams/functional-decomposition.xmind)
 
 ## Status
 
